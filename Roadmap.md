@@ -2,7 +2,7 @@
 
 General roadmap for the project. This page intends to track the features to be expected in this configuration, mapping them with versions.
 
-## v0.4 (end of 2016)
+## v0.4 (Released 04/11/2016)
 
 * Bugfixes and improvements (performance, highlighting, etc).
 * Changes in mappings
