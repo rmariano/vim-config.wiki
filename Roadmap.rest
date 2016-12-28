@@ -1,0 +1,36 @@
+============
+Introduction
+============
+
+General roadmap for the project. This page intends to track the features to be expected in this configuration, mapping them with versions.
+
+Find in this page information about when to expect features for the project, currently supported versions,
+feature deprecations, etc.
+
+v0.4 (Released 04/11/2016)
+--------------------------
+
+* Bugfixes and improvements (performance, highlighting, etc).
+* Changes in mappings
+* Code cleanup and a more compact version
+* Improve installation and setup. Use the ``Makefile`` from now on (former bash script is legacy).
+
+See `list of changes <https://github.com/rmariano/vim-config/pull/16>`_ for this version.
+
+`Release commit <https://github.com/rmariano/vim-config/commit/a89b1b35cb56cdfa54adca47dc8d9128ed0944a9>`_.
+
+v0.5
+----
+
+* Syntax highlighting support for Python format-keyword mappings in strings (curly brackets inside strings).
+* Improve and extend syntax highlighting for Python.
+* Installation and configuration only supported through ``Makefile``. Bash script will be completely
+  deprecated.
+* Initial support of VIM 8 packages.
+
+v0.6
+----
+
+* Vim 8 only support. No versions prior than vim 8.0 will be guaranteed to be supported.
+* Packaging
+* Unit testing
