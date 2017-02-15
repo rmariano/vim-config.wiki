@@ -34,3 +34,4 @@ v0.6
 * Vim 8 only support. No versions prior than vim 8.0 will be guaranteed to be supported.
 * Packaging
 * Unit testing
+* Extra settings: encryption, autowrite, etc
