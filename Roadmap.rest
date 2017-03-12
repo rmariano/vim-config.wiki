@@ -19,8 +19,8 @@ See `list of changes <https://github.com/rmariano/vim-config/pull/16>`_ for this
 
 `Release commit <https://github.com/rmariano/vim-config/commit/a89b1b35cb56cdfa54adca47dc8d9128ed0944a9>`_.
 
-v0.5
-----
+v0.5 (To be released 2017-03-18)
+--------------------------------
 
 * Syntax highlighting support for Python format-keyword mappings in strings (curly brackets inside strings).
 * Improve and extend syntax highlighting for Python.
